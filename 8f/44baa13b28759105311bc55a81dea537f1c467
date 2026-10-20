@@ -1,0 +1,14 @@
+yarn.lock
+  h_9fee6e699064f1 2108-2110,3854-3856,4418-4420,5553-5555,6068-6070
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8f44baa13b28759105311bc55a81dea537f1c467",
+  "prompts": {},
+  "humans": {
+    "h_9fee6e699064f1": {
+      "author": "Vadim Kharin <vadim.kharin@codefresh.io>"
+    }
+  }
+}
