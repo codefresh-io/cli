@@ -1,0 +1,29 @@
+Dockerfile.rootless
+  s_dc58a93a10cb85::t_55693002b79e4f 1,4-5
+Dockerfile.debian
+  s_dc58a93a10cb85::t_55693002b79e4f 1
+Dockerfile.debian-rootless
+  s_dc58a93a10cb85::t_55693002b79e4f 1
+package.json
+  s_dc58a93a10cb85::t_264c606853e1cb 3,41-42
+Dockerfile
+  s_dc58a93a10cb85::t_55693002b79e4f 1,4-5
+yarn.lock
+  s_dc58a93a10cb85::t_643cc9105fbaa9 6969-6972,6976,6978-6981
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1f0b1c899d65a094597536247df493e23ebc9c5c",
+  "prompts": {},
+  "sessions": {
+    "s_dc58a93a10cb85": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "22b73b26-8746-413e-a3d3-5af653ae6589",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "andrii-codefresh <andrii@codefresh.io>"
+    }
+  }
+}
