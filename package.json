@@ -1,6 +1,6 @@
 {
   "name": "codefresh",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "Codefresh command line utility",
   "main": "index.js",
   "preferGlobal": true,

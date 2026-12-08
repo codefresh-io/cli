@@ -6381,6 +6381,128 @@
         "x-sdk-interface": "pipelines.replace"
       }
     },
+    "/pipelines/{name}/triggers": {
+      "post": {
+        "parameters": [
+          {
+            "description": "Name or id of pipeline",
+            "in": "path",
+            "name": "name",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "The created trigger"
+          }
+        },
+        "tags": [
+          "pipelines"
+        ],
+        "operationId": "pipelines-add-trigger",
+        "summary": "Add pipeline git trigger",
+        "x-sdk-interface": "pipelines.addTrigger"
+      }
+    },
+    "/pipelines/{name}/triggers/{triggerId}": {
+      "delete": {
+        "parameters": [
+          {
+            "description": "Name or id of pipeline",
+            "in": "path",
+            "name": "name",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "Id or name of the trigger",
+            "in": "path",
+            "name": "triggerId",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The deleted trigger"
+          }
+        },
+        "tags": [
+          "pipelines"
+        ],
+        "operationId": "pipelines-delete-trigger",
+        "summary": "Delete pipeline git trigger",
+        "x-sdk-interface": "pipelines.deleteTrigger"
+      },
+      "patch": {
+        "parameters": [
+          {
+            "description": "Name or id of pipeline",
+            "in": "path",
+            "name": "name",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "description": "Id or name of the trigger",
+            "in": "path",
+            "name": "triggerId",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "disabled"
+                ],
+                "properties": {
+                  "disabled": {
+                    "type": "boolean"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "The updated trigger"
+          }
+        },
+        "tags": [
+          "pipelines"
+        ],
+        "operationId": "pipelines-update-trigger",
+        "summary": "Enable or disable pipeline git trigger",
+        "x-sdk-interface": "pipelines.updateTrigger"
+      }
+    },
 
     "/step-types": {
       "get": {
