@@ -119,6 +119,8 @@
   </url><url>
     <loc>https://codefresh-io.github.io/cli/authentication/create-context/</loc>
   </url><url>
+    <loc>https://codefresh-io.github.io/cli/pipelines/create-git-trigger/</loc>
+  </url><url>
     <loc>https://codefresh-io.github.io/cli/helm-repos/create-helm-repo/</loc>
   </url><url>
     <loc>https://codefresh-io.github.io/cli/projects/create-project/</loc>
@@ -170,6 +172,8 @@
     <loc>https://codefresh-io.github.io/cli/contexts/delete-context/</loc>
   </url><url>
     <loc>https://codefresh-io.github.io/cli/environments/delete-environment/</loc>
+  </url><url>
+    <loc>https://codefresh-io.github.io/cli/pipelines/delete-git-trigger/</loc>
   </url><url>
     <loc>https://codefresh-io.github.io/cli/helm-repos/delete-helm-repo/</loc>
   </url><url>
@@ -224,6 +228,8 @@
     <loc>https://codefresh-io.github.io/cli/operate-on-resources/patch/</loc>
   </url><url>
     <loc>https://codefresh-io.github.io/cli/agents/patch-agent/</loc>
+  </url><url>
+    <loc>https://codefresh-io.github.io/cli/pipelines/patch-git-trigger/</loc>
   </url><url>
     <loc>https://codefresh-io.github.io/cli/projects/patch-project/</loc>
   </url><url>

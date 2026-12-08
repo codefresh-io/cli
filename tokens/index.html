@@ -232,10 +232,31 @@
           </a>
         </div>
     </li>
+      <li data-nav-id="/cli/pipelines/create-git-trigger/" class="dd-item">
+        <div>
+          <a href="/cli/pipelines/create-git-trigger/">
+            Create Git Trigger
+          </a>
+        </div>
+    </li>
+      <li data-nav-id="/cli/pipelines/delete-git-trigger/" class="dd-item">
+        <div>
+          <a href="/cli/pipelines/delete-git-trigger/">
+            Delete Git Trigger
+          </a>
+        </div>
+    </li>
       <li data-nav-id="/cli/pipelines/delete-pipeline/" class="dd-item">
         <div>
           <a href="/cli/pipelines/delete-pipeline/">
             Delete Pipeline
+          </a>
+        </div>
+    </li>
+      <li data-nav-id="/cli/pipelines/patch-git-trigger/" class="dd-item">
+        <div>
+          <a href="/cli/pipelines/patch-git-trigger/">
+            Patch Git Trigger
           </a>
         </div>
     </li>
@@ -1536,8 +1557,8 @@
       <ul>
         <li><a href="#create-tokens">Create tokens</a></li>
         <li><a href="#get-tokens">Get tokens</a></li>
-        <li><a href="#delete-tokens">Delete tokens</a></li>
         <li><a href="#patch-token">Patch token</a></li>
+        <li><a href="#delete-tokens">Delete tokens</a></li>
       </ul>
     </li>
   </ul>
@@ -1568,14 +1589,14 @@
 <p><code>codefresh get tokens [names|ids..]</code></p>
 <p>Get Codefresh tokens.</p>
 <p>Provide names/ids to filter results by them.</p>
-<h3 id="delete-tokens"><a href="delete-tokens">Delete tokens</a></h3>
-<p><code>codefresh delete tokens [ids..]</code></p>
-<p>Revoke Codefresh token.</p>
-<p>Provide one or many token ids to delete. Ids can be retrieved with &ldquo;get&rdquo; command.</p>
 <h3 id="patch-token"><a href="patch-token">Patch token</a></h3>
 <p><code>codefresh patch tokens &lt;id&gt;</code></p>
 <p>Patch Codefresh token.</p>
 <p>Update token name or scopes using token id. Id can be retrieved using &ldquo;get&rdquo; command.</p>
+<h3 id="delete-tokens"><a href="delete-tokens">Delete tokens</a></h3>
+<p><code>codefresh delete tokens [ids..]</code></p>
+<p>Revoke Codefresh token.</p>
+<p>Provide one or many token ids to delete. Ids can be retrieved with &ldquo;get&rdquo; command.</p>
 
 
 

@@ -232,10 +232,31 @@
           </a>
         </div>
     </li>
+      <li data-nav-id="/cli/pipelines/create-git-trigger/" class="dd-item">
+        <div>
+          <a href="/cli/pipelines/create-git-trigger/">
+            Create Git Trigger
+          </a>
+        </div>
+    </li>
+      <li data-nav-id="/cli/pipelines/delete-git-trigger/" class="dd-item">
+        <div>
+          <a href="/cli/pipelines/delete-git-trigger/">
+            Delete Git Trigger
+          </a>
+        </div>
+    </li>
       <li data-nav-id="/cli/pipelines/delete-pipeline/" class="dd-item">
         <div>
           <a href="/cli/pipelines/delete-pipeline/">
             Delete Pipeline
+          </a>
+        </div>
+    </li>
+      <li data-nav-id="/cli/pipelines/patch-git-trigger/" class="dd-item">
+        <div>
+          <a href="/cli/pipelines/patch-git-trigger/">
+            Patch Git Trigger
           </a>
         </div>
     </li>
@@ -1535,7 +1556,10 @@
     <li>
       <ul>
         <li><a href="#get-pipeline">Get Pipeline</a></li>
+        <li><a href="#create-git-trigger">Create Git Trigger</a></li>
+        <li><a href="#delete-git-trigger">Delete Git Trigger</a></li>
         <li><a href="#delete-pipeline">Delete Pipeline</a></li>
+        <li><a href="#patch-git-trigger">Patch Git Trigger</a></li>
         <li><a href="#run-pipeline">Run Pipeline</a></li>
       </ul>
     </li>
@@ -1562,9 +1586,18 @@
 <h3 id="get-pipeline"><a href="get-pipeline">Get Pipeline</a></h3>
 <p><code>codefresh get pipelines [id..]</code></p>
 <p>Get a specific pipeline or an array of pipelines.</p>
+<h3 id="create-git-trigger"><a href="create-git-trigger">Create Git Trigger</a></h3>
+<p><code>codefresh create git-trigger &lt;pipeline&gt;</code></p>
+<p>Add a git trigger to a pipeline, without replacing the whole pipeline.</p>
+<h3 id="delete-git-trigger"><a href="delete-git-trigger">Delete Git Trigger</a></h3>
+<p><code>codefresh delete git-trigger &lt;pipeline&gt; &lt;trigger&gt;</code></p>
+<p>Delete a git trigger from a pipeline, without replacing the whole pipeline.</p>
 <h3 id="delete-pipeline"><a href="delete-pipeline">Delete Pipeline</a></h3>
 <p><code>codefresh delete pipeline [name]</code></p>
 <p>Delete a pipeline.</p>
+<h3 id="patch-git-trigger"><a href="patch-git-trigger">Patch Git Trigger</a></h3>
+<p><code>codefresh patch git-trigger &lt;pipeline&gt; &lt;trigger&gt;</code></p>
+<p>Enable or disable a git trigger of a pipeline, without replacing the whole pipeline.</p>
 <h3 id="run-pipeline"><a href="run-pipeline">Run Pipeline</a></h3>
 <p><code>codefresh run [name]</code></p>
 <p>Run a pipeline by id or name and attach the created workflow logs.</p>

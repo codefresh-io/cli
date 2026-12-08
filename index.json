@@ -385,6 +385,13 @@
 	"content": "Description Create or update an authentication context.\nCreating authentication contexts enables the ability to work against multiple accounts.\nCommand codefresh auth create-context [name]\nArguments Option Alias Default Description name default Context name Options Option Alias Type Default Description \u0026ndash;cfconfig Custom path for authentication contexts config file (default: \u0026lsquo;/root/.cfconfig\u0026rsquo;) \u0026ndash;help Print help information \u0026ndash;url string https://g.codefresh.io Codefresh system custom url \u0026ndash;api-key API key. required Examples Creating a default context using KEY as the api-key codefresh auth create-context --api-key KEY\nCreating a named context codefresh auth create-context my-context --api-key KEY\n"
 },
 {
+	"uri": "https://codefresh-io.github.io/cli/pipelines/create-git-trigger/",
+	"title": "Create Git Trigger",
+	"tags": [],
+	"description": "",
+	"content": "Description Add a git trigger to a pipeline, without replacing the whole pipeline.\nCommand codefresh create git-trigger \u0026lt;pipeline\u0026gt;\nAliases codefresh create gt \u0026lt;pipeline\u0026gt;\nArguments Option Alias Default Description pipeline Pipeline name or id Output Options Option Alias Type Default Description \u0026ndash;output -o string yaml Output format. The output includes the webhook endpoint and secret\nPossible values:\n- yaml\n- json\n- name\n- id Options Option Alias Type Default Description \u0026ndash;help Print help information \u0026ndash;filename -f YAML or JSON file with the git trigger, in the same format as in the pipeline spec. required Examples Add the git trigger from trigger.yaml to pipeline \u0026ldquo;my-project/my-pipeline\u0026rdquo; codefresh create git-trigger my-project/my-pipeline -f trigger.yaml\n"
+},
+{
 	"uri": "https://codefresh-io.github.io/cli/helm-repos/create-helm-repo/",
 	"title": "Create Helm Repo",
 	"tags": [],
@@ -558,6 +565,13 @@
 	"tags": [],
 	"description": "",
 	"content": "Description Delete an environment.\nCommand codefresh delete environment \u0026lt;id\u0026gt;\nAliases codefresh delete env \u0026lt;id\u0026gt;\nArguments Option Alias Default Description id Environment id Options Option Alias Type Default Description \u0026ndash;help Print help information Examples Delete environment ID codefresh delete environment ID\n"
+},
+{
+	"uri": "https://codefresh-io.github.io/cli/pipelines/delete-git-trigger/",
+	"title": "Delete Git Trigger",
+	"tags": [],
+	"description": "",
+	"content": "Description Delete a git trigger from a pipeline, without replacing the whole pipeline.\nCommand codefresh delete git-trigger \u0026lt;pipeline\u0026gt; \u0026lt;trigger\u0026gt;\nAliases codefresh delete gt \u0026lt;pipeline\u0026gt; \u0026lt;trigger\u0026gt;\nArguments Option Alias Default Description pipeline Pipeline name or id trigger Trigger id or name Options Option Alias Type Default Description \u0026ndash;help Print help information Examples Delete the git trigger \u0026ldquo;on-push\u0026rdquo; from pipeline \u0026ldquo;my-project/my-pipeline\u0026rdquo; codefresh delete git-trigger my-project/my-pipeline on-push\n"
 },
 {
 	"uri": "https://codefresh-io.github.io/cli/helm-repos/delete-helm-repo/",
@@ -742,6 +756,13 @@
 	"content": "Description Patch an agent.\nCommand codefresh patch agent [id|name]\nArguments Option Alias Default Description id name Options Option Alias Type Default Description \u0026ndash;help Print help information \u0026ndash;newName -n New name \u0026ndash;runtimes \u0026ndash;re Agent runtimes Examples Replace agent name. Specifying agent by ID codefresh patch agent ID --name NEW_NAME\nReplace agent runtimes. Specifying agent by NAME codefresh patch agent NAME --re runtime1\n"
 },
 {
+	"uri": "https://codefresh-io.github.io/cli/pipelines/patch-git-trigger/",
+	"title": "Patch Git Trigger",
+	"tags": [],
+	"description": "",
+	"content": "Description Enable or disable a git trigger of a pipeline, without replacing the whole pipeline.\nCommand codefresh patch git-trigger \u0026lt;pipeline\u0026gt; \u0026lt;trigger\u0026gt;\nAliases codefresh patch gt \u0026lt;pipeline\u0026gt; \u0026lt;trigger\u0026gt;\nArguments Option Alias Default Description pipeline Pipeline name or id trigger Trigger id or name Output Options Option Alias Type Default Description \u0026ndash;output -o Output format\nPossible values:\n- yaml\n- json\n- wide\n- name\n- id Options Option Alias Type Default Description \u0026ndash;help Print help information \u0026ndash;enable boolean false Enable the trigger \u0026ndash;disable boolean false Disable the trigger. Its webhook is kept, but pushes do not start builds Examples Disable the git trigger \u0026ldquo;on-push\u0026rdquo; of pipeline \u0026ldquo;my-project/my-pipeline\u0026rdquo; codefresh patch git-trigger my-project/my-pipeline on-push --disable\nEnable the git trigger \u0026ldquo;on-push\u0026rdquo; of pipeline \u0026ldquo;my-project/my-pipeline\u0026rdquo; codefresh patch git-trigger my-project/my-pipeline on-push --enable\n"
+},
+{
 	"uri": "https://codefresh-io.github.io/cli/projects/patch-project/",
 	"title": "Patch Project",
 	"tags": [],
@@ -760,7 +781,7 @@
 	"title": "Pipelines",
 	"tags": [],
 	"description": "",
-	"content": "Get Pipeline codefresh get pipelines [id..]\nGet a specific pipeline or an array of pipelines.\nDelete Pipeline codefresh delete pipeline [name]\nDelete a pipeline.\nRun Pipeline codefresh run [name]\nRun a pipeline by id or name and attach the created workflow logs.\nReturns an exit code according to the workflow finish status (Success: 0, Error: 1, Terminated: 2).\n"
+	"content": "Get Pipeline codefresh get pipelines [id..]\nGet a specific pipeline or an array of pipelines.\nCreate Git Trigger codefresh create git-trigger \u0026lt;pipeline\u0026gt;\nAdd a git trigger to a pipeline, without replacing the whole pipeline.\nDelete Git Trigger codefresh delete git-trigger \u0026lt;pipeline\u0026gt; \u0026lt;trigger\u0026gt;\nDelete a git trigger from a pipeline, without replacing the whole pipeline.\nDelete Pipeline codefresh delete pipeline [name]\nDelete a pipeline.\nPatch Git Trigger codefresh patch git-trigger \u0026lt;pipeline\u0026gt; \u0026lt;trigger\u0026gt;\nEnable or disable a git trigger of a pipeline, without replacing the whole pipeline.\nRun Pipeline codefresh run [name]\nRun a pipeline by id or name and attach the created workflow logs.\nReturns an exit code according to the workflow finish status (Success: 0, Error: 1, Terminated: 2).\n"
 },
 {
 	"uri": "https://codefresh-io.github.io/cli/runner-resources/runner/",
@@ -893,7 +914,7 @@
 	"title": "Download",
 	"tags": [],
 	"description": "",
-	"content": "Description Download audit.\nCommand codefresh download audit\nOptions Option Alias Type Default Description \u0026ndash;help Print help information \u0026ndash;userName filter by user name \u0026ndash;userId filter by codefresh user id \u0026ndash;entity filter by api entity, example: pipeline, account \u0026ndash;entityId filter by api entity id, this value different for each action, example: email, user id \u0026ndash;action filter by api action, get possible values on /api/audit/entitiesList, you will see only actions which was happen in your account \u0026ndash;rs_status filter by response status code \u0026ndash;showTriggers returns only actions related to receiving triggers \u0026ndash;search filter by searching substring in request body or query or params or headers or url \u0026ndash;from filter by date, value is number of milliseconds since 1970 \u0026ndash;to filter by date, value is number of milliseconds since 1970 \u0026ndash;sortField name of sorting field, values: id, createdAt, updatedAt\nPossible values:\n- id\n- createdAt\n- updatedAt \u0026ndash;sortType sorting type, values: ASK, DESK\nPossible values:\n- ASK\n- DESK \u0026ndash;file string /codefresh/volume/cli/codefresh_audit_2026-11-20_08-40-46.csv The name of the file and the directory in which the audit will be saved Examples undefined codefresh download audit --file /var/www/audit.csv\nundefined --entity account --rs_status 200 --sortType DESK --sortField createdAt\n"
+	"content": "Description Download audit.\nCommand codefresh download audit\nOptions Option Alias Type Default Description \u0026ndash;help Print help information \u0026ndash;userName filter by user name \u0026ndash;userId filter by codefresh user id \u0026ndash;entity filter by api entity, example: pipeline, account \u0026ndash;entityId filter by api entity id, this value different for each action, example: email, user id \u0026ndash;action filter by api action, get possible values on /api/audit/entitiesList, you will see only actions which was happen in your account \u0026ndash;rs_status filter by response status code \u0026ndash;showTriggers returns only actions related to receiving triggers \u0026ndash;search filter by searching substring in request body or query or params or headers or url \u0026ndash;from filter by date, value is number of milliseconds since 1970 \u0026ndash;to filter by date, value is number of milliseconds since 1970 \u0026ndash;sortField name of sorting field, values: id, createdAt, updatedAt\nPossible values:\n- id\n- createdAt\n- updatedAt \u0026ndash;sortType sorting type, values: ASK, DESK\nPossible values:\n- ASK\n- DESK \u0026ndash;file string /codefresh/volume/cli/codefresh_audit_2026-12-08_07-23-07.csv The name of the file and the directory in which the audit will be saved Examples undefined codefresh download audit --file /var/www/audit.csv\nundefined --entity account --rs_status 200 --sortType DESK --sortField createdAt\n"
 },
 {
 	"uri": "https://codefresh-io.github.io/cli/more/image-pull-secret/",
@@ -942,7 +963,7 @@
 	"title": "Triggers",
 	"tags": [],
 	"description": "",
-	"content": "[Deprecated] Create Pipeline Trigger codefresh create trigger [event-uri] [pipeline]\n[Deprecated] Create trigger: link pipeline to trigger-event. Deprecated - please use pipeline spec to manager cron trigger.\n[Deprecated] Get Triggers codefresh get triggers\n[Deprecated] Get triggers, optionally filtered by pipeline or event. Deprecated - please use pipeline spec to manager cron triggers.\nOnly cron/registry triggers are supported (for git triggers use codefresh get pip \u0026lt;pip-name\u0026gt; -o json).\n[Deprecated] Get Trigger Types codefresh get trigger-types\n[Deprecated] Get a list of available trigger-types. Deprecated - please use pipeline spec to manager cron trigger.\n[Deprecated] Get Trigger Event codefresh get trigger-events [event-uri]\n[Deprecated] Get trigger-event. Deprecated - please use pipeline spec to manager cron trigger.\n[Deprecated] Delete Pipeline Trigger. Deprecated - please use pipeline spec to manager cron trigger codefresh delete trigger [event-uri] [pipeline]\nDelete trigger: unlink pipeline from trigger-event.\n[Deprecated] Create Trigger Event codefresh create trigger-event\n[Deprecated] Create new trigger-event. Deprecated - please use pipeline spec to manager cron trigger.\n[Deprecated] Delete Trigger Event codefresh delete trigger-event [event-uri]\n[Deprecated] Delete trigger-event. Deprecated - please use pipeline spec to manager cron trigger.\n"
+	"content": "[Deprecated] Create Pipeline Trigger codefresh create trigger [event-uri] [pipeline]\n[Deprecated] Create trigger: link pipeline to trigger-event. Deprecated - please use pipeline spec to manager cron trigger.\n[Deprecated] Get Triggers codefresh get triggers\n[Deprecated] Get triggers, optionally filtered by pipeline or event. Deprecated - please use pipeline spec to manager cron triggers.\nOnly cron/registry triggers are supported (for git triggers use codefresh get pip \u0026lt;pip-name\u0026gt; -o json).\n[Deprecated] Get Trigger Event codefresh get trigger-events [event-uri]\n[Deprecated] Get trigger-event. Deprecated - please use pipeline spec to manager cron trigger.\n[Deprecated] Get Trigger Types codefresh get trigger-types\n[Deprecated] Get a list of available trigger-types. Deprecated - please use pipeline spec to manager cron trigger.\n[Deprecated] Delete Pipeline Trigger. Deprecated - please use pipeline spec to manager cron trigger codefresh delete trigger [event-uri] [pipeline]\nDelete trigger: unlink pipeline from trigger-event.\n[Deprecated] Create Trigger Event codefresh create trigger-event\n[Deprecated] Create new trigger-event. Deprecated - please use pipeline spec to manager cron trigger.\n[Deprecated] Delete Trigger Event codefresh delete trigger-event [event-uri]\n[Deprecated] Delete trigger-event. Deprecated - please use pipeline spec to manager cron trigger.\n"
 },
 {
 	"uri": "https://codefresh-io.github.io/cli/contexts/update-context/",
@@ -1201,7 +1222,7 @@
 	"title": "Secret-Store",
 	"tags": [],
 	"description": "",
-	"content": "hashicorp-vault codefresh create context secret-store hashicorp-vault \u0026lt;name\u0026gt;\nCreate a Hashicorp Vault secret-store context.\nSecret-Store context are used during pipeline execution as API to resolve variables that are parse of Codefresh.\nkubernetes-runtime codefresh create context secret-store kubernetes-runtime \u0026lt;name\u0026gt;\nCreate a secret-store Kubernetes-Runtime context.\nCreate a secret store to use hybrid runtime to access K8S secret/configmap and use it as secret store.\nkubernetes codefresh create context secret-store kubernetes \u0026lt;name\u0026gt;\nCreate a secret-store Kubernetes context.\nSecret-Store context are used during pipeline execution as API to resolve variables that are parse of Codefresh.\n"
+	"content": "kubernetes-runtime codefresh create context secret-store kubernetes-runtime \u0026lt;name\u0026gt;\nCreate a secret-store Kubernetes-Runtime context.\nCreate a secret store to use hybrid runtime to access K8S secret/configmap and use it as secret store.\nkubernetes codefresh create context secret-store kubernetes \u0026lt;name\u0026gt;\nCreate a secret-store Kubernetes context.\nSecret-Store context are used during pipeline execution as API to resolve variables that are parse of Codefresh.\nhashicorp-vault codefresh create context secret-store hashicorp-vault \u0026lt;name\u0026gt;\nCreate a Hashicorp Vault secret-store context.\nSecret-Store context are used during pipeline execution as API to resolve variables that are parse of Codefresh.\n"
 },
 {
 	"uri": "https://codefresh-io.github.io/cli/section/",
@@ -1250,7 +1271,7 @@
 	"title": "Tokens",
 	"tags": [],
 	"description": "",
-	"content": "Create tokens codefresh create token [name]\nGenerate Codefresh token.\nCreate default token or provide \u0026ndash;type and \u0026ndash;subject. See options for more details.\nGet tokens codefresh get tokens [names|ids..]\nGet Codefresh tokens.\nProvide names/ids to filter results by them.\nDelete tokens codefresh delete tokens [ids..]\nRevoke Codefresh token.\nProvide one or many token ids to delete. Ids can be retrieved with \u0026ldquo;get\u0026rdquo; command.\nPatch token codefresh patch tokens \u0026lt;id\u0026gt;\nPatch Codefresh token.\nUpdate token name or scopes using token id. Id can be retrieved using \u0026ldquo;get\u0026rdquo; command.\n"
+	"content": "Create tokens codefresh create token [name]\nGenerate Codefresh token.\nCreate default token or provide \u0026ndash;type and \u0026ndash;subject. See options for more details.\nGet tokens codefresh get tokens [names|ids..]\nGet Codefresh tokens.\nProvide names/ids to filter results by them.\nPatch token codefresh patch tokens \u0026lt;id\u0026gt;\nPatch Codefresh token.\nUpdate token name or scopes using token id. Id can be retrieved using \u0026ldquo;get\u0026rdquo; command.\nDelete tokens codefresh delete tokens [ids..]\nRevoke Codefresh token.\nProvide one or many token ids to delete. Ids can be retrieved with \u0026ldquo;get\u0026rdquo; command.\n"
 },
 {
 	"uri": "https://codefresh-io.github.io/cli/validation/validate-pipeline-yaml/",
