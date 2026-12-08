@@ -1,0 +1,36 @@
+package.json
+  h_86ffe77adf8985 3
+lib/interface/cli/commands/git-trigger/apply.cmd.js
+  h_86ffe77adf8985 1-63
+lib/interface/cli/commands/git-trigger/apply.completion.js
+  h_86ffe77adf8985 1
+lib/interface/cli/commands/git-trigger/create.cmd.js
+  h_86ffe77adf8985 1-59
+lib/interface/cli/commands/git-trigger/create.completion.js
+  h_86ffe77adf8985 1
+lib/interface/cli/commands/git-trigger/delete.cmd.js
+  h_86ffe77adf8985 1-38
+lib/interface/cli/commands/git-trigger/delete.completion.js
+  h_86ffe77adf8985 1
+lib/interface/cli/commands/git-trigger/git-trigger.sdk.spec.js
+  h_86ffe77adf8985 1-227
+lib/interface/cli/commands/git-trigger/helpers.js
+  h_86ffe77adf8985 1-56
+lib/interface/cli/commands/git-trigger/pipeline.positional.js
+  h_86ffe77adf8985 1-23
+lib/logic/entities/GitTrigger.js
+  h_86ffe77adf8985 1-19
+openapi.json
+  h_86ffe77adf8985 6384-6505
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "c5c319b4faf2f7ef0e5416cc68cc033bfd02b935",
+  "prompts": {},
+  "humans": {
+    "h_86ffe77adf8985": {
+      "author": "andrii-codefresh <andrii@codefresh.io>"
+    }
+  }
+}
