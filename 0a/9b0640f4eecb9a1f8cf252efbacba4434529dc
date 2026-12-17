@@ -1,0 +1,31 @@
+lib/interface/cli/commands/offline-logs/ensure-index.cmd.js
+  s_dc58a93a10cb85::t_2167b3a0914348 21
+lib/interface/cli/commands/offline-logs/offload-to-collection.cmd.js
+  s_dc58a93a10cb85::t_a936843b7a755e 154
+lib/interface/cli/commands/offline-logs/offload-to-file.cmd.js
+  s_dc58a93a10cb85::t_955768f3bc2c33 137
+lib/interface/cli/commands/offline-logs/offload-to-file.spec.js
+  s_dc58a93a10cb85::t_12e24f2c3876a4 27,63,94
+lib/interface/cli/commands/offline-logs/utils.js
+  s_dc58a93a10cb85::t_62a44d66d4a40d 36,143
+package.json
+  s_dc58a93a10cb85::t_b3cb449a555dd2 3,65
+yarn.lock
+  s_dc58a93a10cb85::t_ca9bcbd057658e 725-728,929-932,1453-1456,1496,4364-4367,4369-4370,4372-4375,4377-4379,5728-5731,5733,6029-6032,6059-6062,6064-6065
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0a9b0640f4eecb9a1f8cf252efbacba4434529dc",
+  "prompts": {},
+  "sessions": {
+    "s_dc58a93a10cb85": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "22b73b26-8746-413e-a3d3-5af653ae6589",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "andrii-codefresh <andrii@codefresh.io>"
+    }
+  }
+}
