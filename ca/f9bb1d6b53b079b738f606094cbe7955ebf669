@@ -1,0 +1,56 @@
+lib/interface/cli/commands/git-trigger/create.cmd.js
+  s_f9e2977d5b9b6d::t_70aa0a4a58ee0b 1-56
+lib/interface/cli/commands/git-trigger/apply.completion.js
+  s_f9e2977d5b9b6d::t_c7601182e16e05 1
+lib/interface/cli/commands/git-trigger/apply.cmd.js
+  s_f9e2977d5b9b6d::t_96e0bd3c93900c 1-63
+lib/interface/cli/commands/git-trigger/git-trigger.sdk.spec.js
+  s_f9e2977d5b9b6d::t_df8dd41e93d12c 2-7,9-10,12-14,16-30,34-68,70-76,78,83-86,88-91,93,95,115-129,131-137,139-172,174-180,182-203
+  s_f9e2977d5b9b6d::t_9dc495d729cd5c 69,77,87,94,130,138,173,181
+  s_f9e2977d5b9b6d::t_e60e5c64d1a8ed 92,96-100,109-114
+  s_f9e2977d5b9b6d::t_c165ad4afc0d4f 1
+  s_f9e2977d5b9b6d::t_0e7a5b1aa34702 8
+  s_f9e2977d5b9b6d::t_3a5f1d79413737 101-108
+  s_f9e2977d5b9b6d::t_da2e7f3867b1b6 32-33
+  s_f9e2977d5b9b6d::t_4d6b406fa5ea84 79-82
+  s_f9e2977d5b9b6d::t_c28626393f5c8e 11
+  s_f9e2977d5b9b6d::t_a9258ae2d66147 15
+  s_f9e2977d5b9b6d::t_abcf09a7634401 31
+package.json
+  s_f9e2977d5b9b6d::t_3991af9c7eb45c 3
+lib/interface/cli/commands/git-trigger/delete.cmd.js
+  s_f9e2977d5b9b6d::t_0634cd23f08976 1-38
+lib/interface/cli/commands/git-trigger/helpers.js
+  s_f9e2977d5b9b6d::t_4bf001274ef468 1-7,9,13,15,17-18,30-33,36,40,44,46-50
+  s_f9e2977d5b9b6d::t_610d7c7a0ffd27 8,10-12,14,16,19-26,34-35,37-39,41-43,45
+  s_f9e2977d5b9b6d::t_0159fbd3bb023f 27-29
+openapi.json
+  s_f9e2977d5b9b6d::t_310bd301aa52de 6384-6505
+lib/interface/cli/commands/git-trigger/pipeline.positional.js
+  s_f9e2977d5b9b6d::t_c97ee073b6870d 3-9,11-14,16-20
+  s_f9e2977d5b9b6d::t_ab22b77a7abe83 1-2
+  s_f9e2977d5b9b6d::t_04c305acaa8bb5 10
+  s_f9e2977d5b9b6d::t_8fe832a2b5ffc7 15
+lib/logic/entities/GitTrigger.js
+  s_f9e2977d5b9b6d::t_afe45a8af65244 1-19
+lib/interface/cli/commands/git-trigger/delete.completion.js
+  s_f9e2977d5b9b6d::t_98c18c072fc18a 1
+lib/interface/cli/commands/git-trigger/create.completion.js
+  s_f9e2977d5b9b6d::t_cfb4c047006e39 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "caf9bb1d6b53b079b738f606094cbe7955ebf669",
+  "prompts": {},
+  "sessions": {
+    "s_f9e2977d5b9b6d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "71cacbe2-4beb-412b-8cd6-25a89e9bbc9e",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "andrii-codefresh <andrii@codefresh.io>"
+    }
+  }
+}
