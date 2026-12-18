@@ -1,0 +1,18 @@
+lib/interface/cli/commands/pipeline/run.base.js
+  h_9fee6e699064f1 19,54-57
+lib/interface/cli/commands/pipeline/run.cf.js
+  h_9fee6e699064f1 1,24-39
+lib/interface/cli/commands/pipeline/run.cmd.js
+  h_9fee6e699064f1 37-52,152
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "202a62797ac50f1646ef256bb49b573f6d6f742d",
+  "prompts": {},
+  "humans": {
+    "h_9fee6e699064f1": {
+      "author": "Vadim Kharin <vadim.kharin@codefresh.io>"
+    }
+  }
+}
